@@ -37,12 +37,14 @@
             "id": "ba127213d07d6fad",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "Images/Pasted image 20261204132137.png"
+                "file": "01.电子技术基础课程/1.02 电场的基础知识.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "Pasted image 20261204132137"
+              "icon": "lucide-file",
+              "title": "1.02 电场的基础知识"
             }
           }
         ],
@@ -186,7 +188,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Images/Pasted image 20261204132137.png",
+                "file": "01.电子技术基础课程/1.02 电场的基础知识.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -217,8 +219,8 @@
   },
   "active": "ba127213d07d6fad",
   "lastOpenFiles": [
-    "01.电子技术基础课程/1.03 电压和电流.md",
     "Images/Pasted image 20261204132137.png",
+    "01.电子技术基础课程/1.03 电压和电流.md",
     "Pasted image 20261204132108.png",
     "README.md",
     "01.电子技术基础课程/1.02 电场的基础知识.md",
