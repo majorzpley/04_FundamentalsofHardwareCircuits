@@ -1,5 +1,7 @@
 [
   "better-export-pdf",
   "obsidian-pangu",
-  "obsidian-excalidraw-plugin"
+  "obsidian-excalidraw-plugin",
+  "excalidraw-extras",
+  "excalidraw-plotter"
 ]
