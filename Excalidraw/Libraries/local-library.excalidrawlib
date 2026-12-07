@@ -34,11 +34,12 @@
           "version": 36,
           "versionNonce": 1969803333,
           "isDeleted": false,
-          "boundElements": null,
+          "boundElements": [],
           "updated": 1796630683210,
           "created": 1796630485750,
           "link": null,
-          "locked": false
+          "locked": false,
+          "hasTextLink": false
         },
         {
           "id": "DVZjIuUigX4OT4a9GdEAU",
@@ -101,7 +102,7 @@
           "version": 381,
           "versionNonce": 1590722469,
           "isDeleted": false,
-          "boundElements": null,
+          "boundElements": [],
           "updated": 1796630683210,
           "created": 1796630547244,
           "link": null,
@@ -120,7 +121,8 @@
           "endBinding": null,
           "startArrowhead": null,
           "endArrowhead": null,
-          "polygon": false
+          "polygon": false,
+          "hasTextLink": false
         },
         {
           "id": "C9Nyw-zosw5SoIHhtigLj",
@@ -198,7 +200,7 @@
           "version": 1098,
           "versionNonce": 1380664069,
           "isDeleted": false,
-          "boundElements": null,
+          "boundElements": [],
           "updated": 1796630683210,
           "created": 1796630584423,
           "link": null,
@@ -237,7 +239,8 @@
           "endBinding": null,
           "startArrowhead": null,
           "endArrowhead": null,
-          "polygon": false
+          "polygon": false,
+          "hasTextLink": false
         },
         {
           "id": "ew57dBlA",
@@ -264,7 +267,7 @@
           "version": 21,
           "versionNonce": 1027742667,
           "isDeleted": false,
-          "boundElements": null,
+          "boundElements": [],
           "updated": 1796630683210,
           "created": 1796630658613,
           "locked": false,
@@ -280,7 +283,8 @@
           "autoResize": true,
           "lineHeight": 1.25,
           "labelPosition": null,
-          "hasTextLink": false
+          "hasTextLink": false,
+          "link": null
         },
         {
           "id": "362BPzNt",
@@ -307,7 +311,7 @@
           "version": 15,
           "versionNonce": 1146526309,
           "isDeleted": false,
-          "boundElements": null,
+          "boundElements": [],
           "updated": 1796630683210,
           "created": 1796630661741,
           "locked": false,
@@ -323,7 +327,8 @@
           "autoResize": true,
           "lineHeight": 1.25,
           "labelPosition": null,
-          "hasTextLink": false
+          "hasTextLink": false,
+          "link": null
         }
       ],
       "created": 1796630690652
