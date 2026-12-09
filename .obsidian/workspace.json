@@ -4,79 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "7e4981b6592c22e9",
+        "id": "3d39a13ce939a0cf",
         "type": "tabs",
         "children": [
           {
-            "id": "7193d75a1491c6f6",
+            "id": "427d4f6733569920",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01.电子技术基础课程/1.11 锌锰干电池的工作原理.md",
+                "file": "01.电子技术基础课程/1.13 铅酸充电电池.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "1.11 锌锰干电池的工作原理"
-            }
-          },
-          {
-            "id": "2da9c140eab8fb8a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "01.电子技术基础课程/1.11 锌锰干电池的工作原理.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "1.11 锌锰干电池的工作原理"
-            }
-          },
-          {
-            "id": "7736d6edbd3d608c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "01.电子技术基础课程/1.11 锌锰干电池的工作原理.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "1.11 锌锰干电池的工作原理"
-            }
-          },
-          {
-            "id": "a40cb0dda643fefe",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "01.电子技术基础课程/1.12 镍镉、镍氢充电电池.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "1.12 镍镉、镍氢充电电池"
-            }
-          },
-          {
-            "id": "605a6c093ee23498",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Excalidraw/Drawing 2026-12-09 13.21.28.excalidraw.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Drawing 2026-12-09 13.21.28.excalidraw"
+              "title": "1.13 铅酸充电电池"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -247,11 +192,14 @@
       "science-input-helper:Science Input Helper": false
     }
   },
-  "active": "031146fd8c827a66",
+  "active": "427d4f6733569920",
   "lastOpenFiles": [
-    "Images/Pasted image 20261209134557.png",
+    "Images/Pasted image 20261209135824.png",
+    "01.电子技术基础课程/1.13 铅酸充电电池.md",
     "Excalidraw/Drawing 2026-12-09 13.21.28.excalidraw.md",
     "01.电子技术基础课程/1.12 镍镉、镍氢充电电池.md",
+    "Excalidraw/Drawing 2026-12-09 13.50.57.excalidraw.md",
+    "Images/Pasted image 20261209134557.png",
     "Images/Pasted image 20261209132317.png",
     "Excalidraw/Drawing 2026-12-09 11.37.08.excalidraw.md",
     "01.电子技术基础课程/1.11 锌锰干电池的工作原理.md",
@@ -280,11 +228,7 @@
     "Excalidraw/Drawing 2026-12-05 14.58.46.excalidraw.md",
     "Excalidraw/Drawing 2026-12-05 12.57.52.excalidraw.md",
     "Excalidraw/Drawing 2026-12-05 12.32.14.excalidraw.md",
-    "Excalidraw/Drawing 2026-12-05 12.11.26.excalidraw.md",
-    "Excalidraw/Drawing 2026-12-04 14.26.33.excalidraw.md",
     "Images/Pasted image 20261207161206.png",
-    "Images/Pasted image 20261207155222.png",
-    "Images/Pasted image 20261207153426.png",
     "Excalidraw/Libraries/circuit-components.excalidrawlib",
     "Excalidraw/Libraries/local-library.excalidrawlib",
     "Excalidraw/Libraries/math-teacher-library.excalidrawlib",

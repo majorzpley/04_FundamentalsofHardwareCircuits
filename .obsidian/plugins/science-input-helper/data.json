@@ -5,8 +5,8 @@
   "quickInputKeepOpen": true,
   "quickInputFocusHotkey": "Ctrl+J",
   "quickInputPosition": {
-    "left": 406,
-    "top": 646
+    "left": 369,
+    "top": 207
   },
   "enableGreekLetterHelper": true,
   "greekOutputMode": "latex",
