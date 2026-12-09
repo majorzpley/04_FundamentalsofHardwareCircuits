@@ -1,0 +1,10 @@
+{
+  "outputFormat": "extended",
+  "showFloatingToolbar": true,
+  "toolbarPosition": "floating",
+  "floatingToolbarPosition": "on-click",
+  "floatingToolbarCollapsed": false,
+  "enableTabNavigation": true,
+  "defaultAlign": "none",
+  "language": "auto"
+}
