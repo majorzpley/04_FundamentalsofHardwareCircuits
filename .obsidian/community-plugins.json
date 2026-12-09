@@ -4,5 +4,7 @@
   "obsidian-excalidraw-plugin",
   "excalidraw-extras",
   "excalidraw-plotter",
-  "excalidraw-mirror"
+  "excalidraw-mirror",
+  "science-input-helper",
+  "obsidian-latex-suite"
 ]

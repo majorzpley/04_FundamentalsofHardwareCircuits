@@ -1,0 +1,15 @@
+{
+  "defaultInsertMode": "inline",
+  "openPanelOnStartup": false,
+  "defaultTemplateCategory": "all",
+  "quickInputKeepOpen": true,
+  "quickInputFocusHotkey": "Ctrl+J",
+  "quickInputPosition": {
+    "left": 406,
+    "top": 646
+  },
+  "enableGreekLetterHelper": true,
+  "greekOutputMode": "latex",
+  "includeVariantGreekLetters": true,
+  "showAllGreekLettersForKeyword": true
+}
