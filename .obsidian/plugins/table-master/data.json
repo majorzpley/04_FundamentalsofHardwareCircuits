@@ -3,7 +3,7 @@
   "showFloatingToolbar": true,
   "toolbarPosition": "floating",
   "floatingToolbarPosition": "on-click",
-  "floatingToolbarCollapsed": true,
+  "floatingToolbarCollapsed": false,
   "enableTabNavigation": true,
   "defaultAlign": "none",
   "language": "auto"
