@@ -41,16 +41,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01.电子技术基础课程/1.22 电压、电流的参考方向和功率吸收与释放.md",
+                "file": "01.电子技术基础课程/1.23 欧姆定律和焦耳定律.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "1.22 电压、电流的参考方向和功率吸收与释放"
+              "title": "1.23 欧姆定律和焦耳定律"
+            }
+          },
+          {
+            "id": "a9d6abc2fe547f4b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "01.电子技术基础课程/1.23 欧姆定律和焦耳定律.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "1.23 欧姆定律和焦耳定律"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -221,11 +235,14 @@
       "science-input-helper:Science Input Helper": false
     }
   },
-  "active": "031146fd8c827a66",
+  "active": "a9d6abc2fe547f4b",
   "lastOpenFiles": [
+    "Images/Pasted image 20261218200759.png",
+    "Excalidraw/Drawing 2026-12-18 19.55.24.excalidraw.md",
+    "01.电子技术基础课程/1.23 欧姆定律和焦耳定律.md",
+    "01.电子技术基础课程/1.22 电压、电流的参考方向和功率吸收与释放.md",
     "Images/Pasted image 20261218185401.png",
     "Excalidraw/Drawing 2026-12-18 18.32.09.excalidraw.md",
-    "01.电子技术基础课程/1.22 电压、电流的参考方向和功率吸收与释放.md",
     "01.电子技术基础课程/1.21 基尔霍夫电流、电压定律.md",
     "Images/Pasted image 20261216204448.png",
     "Excalidraw/Drawing 2026-12-16 19.01.43.excalidraw.md",
@@ -255,10 +272,7 @@
     "Images/Pasted image 20261213164603.png",
     "Excalidraw/Drawing 2026-12-13 09.42.24.excalidraw.md",
     "01.电子技术基础课程/1.08 电源的串并联.md",
-    "01.电子技术基础课程/1.06 电源和电动势.md",
-    "01.电子技术基础课程/1.04 直流电与交流电.md",
     "Images/Pasted image 20261212201432.png",
-    "Images/Pasted image 20261212202847.png",
     "Excalidraw/Libraries/html-input-elements.excalidrawlib",
     "Excalidraw/Libraries/logos.excalidrawlib",
     "Excalidraw/Libraries/circuit-components.excalidrawlib",
