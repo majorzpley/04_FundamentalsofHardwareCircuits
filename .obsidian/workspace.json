@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01.电子技术基础课程/1.23 欧姆定律和焦耳定律.md",
+                "file": "01.电子技术基础课程/1.24 纯电阻的功率计算.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "1.23 欧姆定律和焦耳定律"
+              "title": "1.24 纯电阻的功率计算"
             }
           }
         ],
@@ -237,9 +237,10 @@
   },
   "active": "a9d6abc2fe547f4b",
   "lastOpenFiles": [
+    "01.电子技术基础课程/1.23 欧姆定律和焦耳定律.md",
+    "01.电子技术基础课程/1.24 纯电阻的功率计算.md",
     "Images/Pasted image 20261218200759.png",
     "Excalidraw/Drawing 2026-12-18 19.55.24.excalidraw.md",
-    "01.电子技术基础课程/1.23 欧姆定律和焦耳定律.md",
     "01.电子技术基础课程/1.22 电压、电流的参考方向和功率吸收与释放.md",
     "Images/Pasted image 20261218185401.png",
     "Excalidraw/Drawing 2026-12-18 18.32.09.excalidraw.md",
@@ -272,7 +273,6 @@
     "Images/Pasted image 20261213164603.png",
     "Excalidraw/Drawing 2026-12-13 09.42.24.excalidraw.md",
     "01.电子技术基础课程/1.08 电源的串并联.md",
-    "Images/Pasted image 20261212201432.png",
     "Excalidraw/Libraries/html-input-elements.excalidrawlib",
     "Excalidraw/Libraries/logos.excalidrawlib",
     "Excalidraw/Libraries/circuit-components.excalidrawlib",
